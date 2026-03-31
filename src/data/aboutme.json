@@ -1,0 +1,69 @@
+{
+  "profile": {
+    "name": "Bùi Anh Dũng",
+    "alias": "Duxn",
+    "title": "Frontend Engineer | React.js & Next.js Specialist",
+    "bio": "Một lập trình viên Frontend đầy nhiệt huyết từ Hà Nội, hiện đang là sinh viên năm 3 Khoa CNTT tại NEU. Tôi không chỉ viết code, tôi xây dựng những giải pháp số ưu tiên trải nghiệm người dùng và hiệu suất cao.",
+    "motto": "Code with purpose, design with empathy.",
+    "location": "Hà Nội, Việt Nam",
+    "socials": {
+      "github": "https://github.com/duxn",
+      "linkedin": "https://linkedin.com/in/duxn-dev",
+      "facebook": "https://facebook.com/duxn.profile"
+    }
+  },
+  "education": {
+    "institution": "Đại học Kinh tế Quốc dân (NEU)",
+    "major": "Công nghệ thông tin",
+    "focus": "Phát triển phần mềm & Hệ thống thông tin quản lý",
+    "status": "Junior (Năm 3)",
+    "notable_achievements": [
+      "GPA chuyên ngành thuộc nhóm ưu tú",
+      "Thành viên tích cực trong các câu lạc bộ công nghệ tại trường"
+    ]
+  },
+  "core_competencies": {
+    "languages": ["JavaScript (ES6+)", "TypeScript", "Java", "SQL"],
+    "frontend": ["React.js", "Next.js", "Tailwind CSS", "Redux Toolkit", "Framer Motion"],
+    "backend_cloud": ["Node.js", "Firebase", "SQL Server", "Firestore"],
+    "dev_tools": ["Git", "Vite", "PostCSS", "Vercel", "Android Studio"]
+  },
+  "featured_projects": [
+    {
+      "id": "job-portal",
+      "title": "Smart Job Search Platform",
+      "description": "Nền tảng kết nối ứng viên và nhà tuyển dụng. Tập trung vào trải nghiệm lọc tìm kiếm nhanh và giao diện quản lý hồ sơ trực quan.",
+      "role": "Frontend Lead",
+      "tech_stack": ["Next.js", "Tailwind CSS", "Redux", "REST API"],
+      "key_features": [
+        "Real-time search & filtering",
+        "Responsive Dashboard cho nhà tuyển dụng",
+        "Hệ thống thông báo đẩy (Push Notifications)"
+      ]
+    },
+    {
+      "id": "neu-reader",
+      "title": "Neu Reader",
+      "description": "Ứng dụng hỗ trợ đọc và quản lý tài liệu dành riêng cho sinh viên NEU. Giải quyết vấn đề tiếp cận học liệu một cách hiện đại.",
+      "role": "Full-stack Developer",
+      "tech_stack": ["React.js", "Firebase", "PostgreSQL"],
+      "impact": "Giúp sinh viên tối ưu hóa thời gian nghiên cứu và lưu trữ tài liệu học tập cá nhân."
+    },
+    {
+      "id": "events-project",
+      "title": "Dynamic Events Manager",
+      "description": "Hệ thống quản lý sự kiện quy mô lớn, tích hợp bản đồ và lịch trình tương tác.",
+      "tech_stack": ["React", "TypeScript", "Vite"],
+      "status": "Deployed on GitHub Pages"
+    }
+  ],
+  "experience_philosophy": {
+    "approach": "Tôi tin vào việc tối ưu hóa SEO ngay từ dòng code đầu tiên và đảm bảo tính Accessible (khả năng tiếp cận) cho mọi người dùng.",
+    "learning_path": "Đang nghiên cứu sâu về Java Concurrency và Structured Concurrency để tối ưu hóa xử lý đa luồng cho các hệ thống phức tạp."
+  },
+  "lifestyle_and_values": {
+    "fitness": "Vận động viên cầu lông phong trào, luôn duy trì kỷ luật từ sân đấu đến bàn làm việc.",
+    "content_creation": "Yêu thích việc chia sẻ kiến thức về dinh dưỡng (Healthy Food) và lối sống lành mạnh cho cộng đồng lập trình viên.",
+    "interest": ["UI/UX Design", "Database Optimization", "Professional Photography"]
+  }
+}
