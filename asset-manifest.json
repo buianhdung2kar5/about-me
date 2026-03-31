@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/about-duxn/static/css/main.715d069e.css",
+    "main.js": "/about-duxn/static/js/main.0322e4c3.js",
+    "static/js/453.71d429f4.chunk.js": "/about-duxn/static/js/453.71d429f4.chunk.js",
+    "static/media/healthy.png": "/about-duxn/static/media/healthy.ccc754a9b93ce2aa6a9b.png",
+    "static/media/events.png": "/about-duxn/static/media/events.0663df6d581b9d0e4fb7.png",
+    "static/media/badminton.png": "/about-duxn/static/media/badminton.3e1c7a5c1bc4af14ee44.png",
+    "static/media/job-portal.png": "/about-duxn/static/media/job-portal.11e5d36f6536cc160b87.png",
+    "static/media/neu-reader.png": "/about-duxn/static/media/neu-reader.7dda3d09dbae8e8d5d46.png",
+    "static/media/avatar.png": "/about-duxn/static/media/avatar.26a2716dab24e8733b4a.png",
+    "index.html": "/about-duxn/index.html",
+    "main.715d069e.css.map": "/about-duxn/static/css/main.715d069e.css.map",
+    "main.0322e4c3.js.map": "/about-duxn/static/js/main.0322e4c3.js.map",
+    "453.71d429f4.chunk.js.map": "/about-duxn/static/js/453.71d429f4.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.715d069e.css",
+    "static/js/main.0322e4c3.js"
+  ]
+}
